@@ -1,32 +1,29 @@
-# Pomodoro Timer Demo / 番茄鐘示範專案
+我的番茄鐘計時器 Pomodoro Timer
 
-A clean, single-file Pomodoro Timer web app created for **Week 12 (Fork & Remix with AI)** of the Freshman AI Course.
-這是一個專為大一 AI 課程 **第 12 週（Fork 與 AI 改造實作）** 設計的極簡單一檔案番茄鐘網頁小程式。
+🌐 網站連結
 
-## Live Demo / 線上展示
+https://p0961545108-max.github.io/pomodoro-demo/
 
-* **Live Website**: https://hollowmanx-coder.github.io/pomodoro-demo/
-* **Repository**: https://github.com/hollowmanx-coder/pomodoro-demo
+✨ 修改內容
 
-## Features / 功能特色
+1. 將原本的英文介面改為繁體中文。
+2. 新增暗黑模式，可以切換明亮與暗黑主題。
+3. 將專注時間調整為 50 分鐘。
+4. 將休息時間調整為 10 分鐘。
+5. 保留開始、暫停、重設及倒數結束提示音功能。
+6. 保留瀏覽器分頁的倒數時間顯示。
 
-* **Focus (25 min) & Short Break (5 min)** mode switcher（專注 25 分鐘 / 休息 5 分鐘切換）
-* **Start / Pause / Reset** controls（開始 / 暫停 / 重置）
-* Gentle sound notification when the timer finishes（倒數結束柔和提示音）
-* **All-in-One `index.html`**: HTML, CSS, and JavaScript are in a single file with clear landmark comments, making it easy to read and modify with AI（結構、外觀、邏輯全部寫在同一個 `index.html`，方便給 AI 閱讀與修改）
+🤖 AI 工具
 
-## How to Fork & Remix / 如何 Fork 並改造成自己的版本
+* AI 工具：ChatGPT
+* 使用模型：GPT-6
 
-1. **Fork** this repository to your own GitHub account.
-   點擊右上角的 **Fork**，將此專案複刻到自己的帳號下。
-2. Go to **Settings → Pages**, set Branch to **`main`**, and click **Save** to preview the original version.
-   到自己副本的 **Settings → Pages**，將 Branch 設為 **`main`** 並儲存，先確認原版能正常打開。
-3. Open `index.html`, click **Copy raw file**, and ask AI to customize it (for example: Traditional Chinese UI, Dark Mode, or a 50/10 study mode).
-   點開 `index.html` 複製程式碼，請 AI 幫你改成繁體中文、深色模式或新增 50/10 分鐘模式。
-4. Click **Edit this file** (`✏️`), paste your updated code, and **Commit changes**.
-   回到 GitHub 點擊編輯貼上修改後的程式碼並提交。
+💬 使用的 Prompt
 
-## License / 授權條款
+請協助修改原有的 Pomodoro Timer 程式碼，將介面改為繁體中文，新增暗黑模式，並將專注時間設定為 50 分鐘、休息時間設定為 10 分鐘。請保留原本的開始、暫停、重設、倒數顯示及時間結束提示音功能，並提供完整的 HTML 程式碼。
 
-This project is licensed under the [MIT License](LICENSE).
-本專案採用 [MIT License](LICENSE) 開源授權，歡迎自由 Fork、學習與改造！
+📌 原始專案來源
+
+https://github.com/hollowmanx-coder/pomodoro-demo
+
+本專案以原始 Pomodoro Timer 為基礎，使用 AI 協助修改與完成。
